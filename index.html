@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Changlin Cai · Personal Page</title>
+  <meta name="description" content="Personal page of Changlin Cai, an undergraduate student at XJTLU Entrepreneur College (Taicang).">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <span class="logo">YN<span class="dot">.</span></span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle" title="Toggle theme">🌙</button>
+    </nav>
+    <div class="hero-content">
+      <p class="greeting">Hi, I am</p>
+      <h1 class="name" id="typed-name">Changlin Cai</h1>
+      <p class="tagline">Undergraduate · XJTLU Entrepreneur College (Taicang)</p>
+      <p class="subtitle">Interested in networking, distributed computing and machine learning.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="#projects">View my projects</a>
+        <a class="btn btn-ghost" href="mailto:Changlin.Cai24@student.xjtlu.edu.cn">Email me</a>
+      </div>
+    </div>
+    <div class="scroll-hint" id="scroll-hint">scroll ↓</div>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I am a third-year undergraduate at XJTLU Entrepreneur College (Taicang), studying
+        artificial intelligence and computing. I like building small systems end to end:
+        from a database-backed search prototype to a campus service web app. This page is
+        itself a small project: it is deployed on GitHub Pages and, in my CSI205TC
+        coursework, I use it to observe how a web page travels across the Internet.
+      </p>
+      <div class="skill-tags">
+        <span>Python</span><span>JavaScript</span><span>SQL</span><span>PySpark</span>
+        <span>Wireshark</span><span>Git</span><span>HTML/CSS</span>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <div class="card">
+        <div class="card-head">
+          <h3>XJTLU Entrepreneur College (Taicang)</h3>
+          <span class="badge">2024 – Present</span>
+        </div>
+        <p class="card-sub">BEng · Artificial Intelligence and Advanced Technology</p>
+        <ul class="plain-list">
+          <li>Modules include Networking and Distributed Computing (CSI205TC),
+              Database Development and Design (SOE206TC), and AI Programming (AIP202TC).</li>
+          <li>Hands-on labs with TCP/UDP socket programming, Hadoop, Spark and MLlib.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <article class="card project">
+          <h3>Campus Helper</h3>
+          <p class="card-sub">Group demo · Next.js + Cloudflare</p>
+          <p>A campus assistant web app covering office-hour booking, study-space
+            seats, class reminders and a lost-and-found board with AI-assisted matching.</p>
+        </article>
+        <article class="card project">
+          <h3>LMO Lens</h3>
+          <p class="card-sub">Coursework · Flask + SQLite</p>
+          <p>A cross-course concept search prototype for Learning Mall with a
+            prerequisite-chain navigator, built around recursive SQL and full-text search.</p>
+        </article>
+        <article class="card project">
+          <h3>Socket Video Streaming</h3>
+          <p class="card-sub">Coursework · Python sockets</p>
+          <p>A TCP and UDP video streaming pair with sequence numbers, loss counting
+            and throughput measurement, analysed with Wireshark captures.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:Changlin.Cai24@student.xjtlu.edu.cn">Changlin.Cai24@student.xjtlu.edu.cn</a></p>
+      <p>GitHub: <a href="https://github.com/Lsix-hub" target="_blank" rel="noopener">github.com/Lsix-hub</a></p>
+      <p class="tiny-note">This page is hosted by GitHub Pages. You can find its source in the
+        <code>Lsix-hub.github.io</code> repository.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Changlin Cai · Built with plain HTML/CSS/JS, hosted on GitHub Pages</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
